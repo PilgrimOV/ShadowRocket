@@ -65,6 +65,16 @@ Before claiming a config/list is ready, read the edited file again and run the
 narrowest relevant check available. If Shadowrocket UI or runtime verification is
 needed, say that clearly instead of guessing.
 
+## Git delivery
+
+Use `main` as the only canonical and pushable branch. If temporary local task
+branches or worktrees are used, merge accepted work into `main` and delete the
+temporary branch/worktree before publishing. Run `python3 scripts/setup-repository.py`
+in a fresh clone to activate `.githooks/pre-push` (`--main-only`), Gitleaks
+checks, and local Git defaults (`push.default=simple`, `pull.ff=only`). Keep
+`.gitleaks.toml` intact and avoid placing real keys, tokens, cookies, or private
+endpoints in tracked files.
+
 ## Agent skills
 
 ### Issue tracker

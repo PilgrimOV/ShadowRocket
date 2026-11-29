@@ -2,3 +2,7 @@
 
 # Local issue tracker drafts
 /.scratch/
+
+# Python bytecode
+__pycache__/
+*.py[cod]
