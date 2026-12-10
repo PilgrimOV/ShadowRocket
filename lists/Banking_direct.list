@@ -1,5 +1,5 @@
 # Banking_direct.list — банки, платежи, госинфраструктура DIRECT
-# Generated: 2026-06-04
+# Updated: 2026-12-10
 # Shadowrocket rules
 
 # Госуслуги / государственные сайты / регулятор
@@ -52,7 +52,8 @@ DOMAIN-SUFFIX,sbpvtb.ru
 DOMAIN-SUFFIX,vtb.ru
 DOMAIN-SUFFIX,vtb.com
 DOMAIN-SUFFIX,vtb24.ru
-DOMAIN-SUFFIX,втб.рф
+# втб.рф
+DOMAIN-SUFFIX,xn--90ab2c.xn--p1ai
 DOMAIN-SUFFIX,vtb.promo
 DOMAIN-SUFFIX,vtb-auto.ru
 DOMAIN-SUFFIX,vtbrussia.ru
@@ -75,7 +76,8 @@ DOMAIN-SUFFIX,facct.ru
 DOMAIN-SUFFIX,sber.ru
 DOMAIN-SUFFIX,sberbank.ru
 DOMAIN-SUFFIX,sberbank.com
-DOMAIN-SUFFIX,сбербанк.рф
+# сбербанк.рф
+DOMAIN-SUFFIX,xn--80abap1arsf.xn--p1ai
 DOMAIN-SUFFIX,sberbusiness.ru
 DOMAIN-SUFFIX,sberbankaktivno.ru
 DOMAIN-SUFFIX,sberbankvmeste.ru
@@ -154,7 +156,8 @@ DOMAIN-SUFFIX,halva.tel
 
 # Россельхозбанк
 DOMAIN-SUFFIX,rshb.ru
-DOMAIN-SUFFIX,россельхозбанк.рф
+# россельхозбанк.рф
+DOMAIN-SUFFIX,xn--80ablircrccqma8cwf.xn--p1ai
 DOMAIN-SUFFIX,rshb.pro
 
 # Другие системно значимые банки РФ
@@ -177,6 +180,8 @@ DOMAIN-SUFFIX,rosbank.ru
 DOMAIN-SUFFIX,rosbank-auto.ru
 DOMAIN-SUFFIX,rosbank-dom.ru
 DOMAIN-SUFFIX,mtsbank.ru
+DOMAIN-SUFFIX,mtsdengi.ru
+DOMAIN-SUFFIX,dbo-dengi.online
 DOMAIN-SUFFIX,otpbank.ru
 DOMAIN-SUFFIX,rencredit.ru
 DOMAIN-SUFFIX,homecredit.ru

@@ -1,6 +1,37 @@
+# Custom_whitelist.list — дополнение к внешним белым спискам (DIRECT на улице)
+# Updated: 2026-12-10
+
+# Маркетплейсы (AliExpress / WB)
 DOMAIN-SUFFIX,aliexpress.ru
 DOMAIN-SUFFIX,aliexpress.com
+DOMAIN-SUFFIX,aliexpress-media.com
 DOMAIN-SUFFIX,taobao.com
 DOMAIN-SUFFIX,alibaba.com
 DOMAIN-SUFFIX,wb.ru
-DOMAIN-SUFFIX,aliexpress-media.com
+
+# Такси Максим (чат, статика и основные домены)
+DOMAIN-SUFFIX,taximaxim.ru
+DOMAIN-SUFFIX,taximaxim.com
+DOMAIN-SUFFIX,taxsee.ru
+DOMAIN-SUFFIX,taxsee.com
+
+# МТС (облачные и служебные домены из логов)
+DOMAIN-SUFFIX,mwsapis.ru
+DOMAIN-SUFFIX,mts-ws.net
+DOMAIN-SUFFIX,mobile-bb.com
+
+# Яндекс (служебная проверка связи)
+DOMAIN-SUFFIX,network-lc.ru
+
+# ВК / MAX / Mail.ru (закрытие утечек и страховка от поштучных sun*-шардов)
+DOMAIN-SUFFIX,apptracer.ru
+DOMAIN-SUFFIX,studilka.ru
+DOMAIN-SUFFIX,userapi.com
+DOMAIN-SUFFIX,vk.com
+DOMAIN-SUFFIX,vk.me
+DOMAIN-SUFFIX,mycdn.me
+DOMAIN-SUFFIX,vk-cdn.net
+
+# 2ГИС
+DOMAIN-SUFFIX,2gis.ru
+DOMAIN-SUFFIX,2gis.com
