@@ -274,3 +274,12 @@ DOMAIN-SUFFIX,tochka-tech.com
 DOMAIN-SUFFIX,ozonbankdocs.ru
 DOMAIN,finance.ozon.ru
 DOMAIN,bank.yandex.ru
+
+# Финуслуги (Мосбиржа) и Госключ
+DOMAIN-SUFFIX,finuslugi.ru
+DOMAIN-SUFFIX,goskey.ru
+
+# CDN Альфа-Банка и сервисы Т-Банка / Сбера
+DOMAIN-SUFFIX,servicecdn.ru
+DOMAIN-SUFFIX,sberdevices.ru
+DOMAIN-SUFFIX,sberbank-ast.ru

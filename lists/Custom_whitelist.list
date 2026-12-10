@@ -1,7 +1,64 @@
-# Custom_whitelist.list — дополнение к внешним белым спискам (DIRECT на улице)
+# Custom_whitelist.list — расширенный DIRECT для критичных сервисов РФ (улица / общие правила)
 # Updated: 2026-12-10
 
-# Маркетплейсы (AliExpress / WB)
+# === Тюменская область (региональный белый список) ===
+DOMAIN-SUFFIX,tgt72.ru
+DOMAIN-SUFFIX,tmn-parking.ru
+DOMAIN-SUFFIX,admtyumen.ru
+DOMAIN-SUFFIX,72to.ru
+DOMAIN-SUFFIX,tyumen-city.ru
+DOMAIN-SUFFIX,iris72.ru
+
+# === Экосистема Яндекса (служебные, карты, облако, сервисы) ===
+DOMAIN-SUFFIX,yandex.ru
+DOMAIN-SUFFIX,yandex.net
+DOMAIN-SUFFIX,yandex.com
+DOMAIN-SUFFIX,yandex.com.tr
+DOMAIN-SUFFIX,yandex
+DOMAIN-SUFFIX,yastatic.net
+DOMAIN-SUFFIX,yandexcloud.net
+DOMAIN-SUFFIX,yandexadexchange.net
+DOMAIN-SUFFIX,yango.com
+DOMAIN-SUFFIX,yantp.net
+DOMAIN-SUFFIX,network-lc.ru
+DOMAIN-SUFFIX,kinopoisk.ru
+DOMAIN-SUFFIX,auto.ru
+DOMAIN-SUFFIX,edadeal.ru
+
+# === ВК / MAX / Mail.ru / RuStore ===
+DOMAIN-SUFFIX,vk.ru
+DOMAIN-SUFFIX,vk.com
+DOMAIN-SUFFIX,vk.me
+DOMAIN-SUFFIX,userapi.com
+DOMAIN-SUFFIX,vkuserphoto.ru
+DOMAIN-SUFFIX,vkuser.net
+DOMAIN-SUFFIX,vkuservideo.net
+DOMAIN-SUFFIX,vkuseraudio.net
+DOMAIN-SUFFIX,vk-cdn.net
+DOMAIN-SUFFIX,vk-portal.net
+DOMAIN-SUFFIX,ok.ru
+DOMAIN-SUFFIX,okcdn.ru
+DOMAIN-SUFFIX,mycdn.me
+DOMAIN-SUFFIX,mail.ru
+DOMAIN-SUFFIX,max.ru
+DOMAIN-SUFFIX,oneme.ru
+DOMAIN-SUFFIX,rustore.ru
+DOMAIN-SUFFIX,dzen.ru
+DOMAIN-SUFFIX,apptracer.ru
+DOMAIN-SUFFIX,studilka.ru
+
+# === Маркетплейсы и классифайды ===
+DOMAIN-SUFFIX,ozon.ru
+DOMAIN-SUFFIX,ozone.ru
+DOMAIN-SUFFIX,ozonusercontent.com
+DOMAIN-SUFFIX,wildberries.ru
+DOMAIN-SUFFIX,wb.ru
+DOMAIN-SUFFIX,wbbasket.ru
+DOMAIN-SUFFIX,geobasket.ru
+DOMAIN-SUFFIX,megamarket.ru
+DOMAIN-SUFFIX,sbermegamarket.ru
+DOMAIN-SUFFIX,avito.ru
+DOMAIN-SUFFIX,avito.st
 DOMAIN-SUFFIX,aliexpress.ru
 DOMAIN-SUFFIX,aliexpress.com
 DOMAIN-SUFFIX,aliexpress-media.com
@@ -10,59 +67,140 @@ DOMAIN-SUFFIX,aliapp.org
 DOMAIN-SUFFIX,alicdn.com
 DOMAIN-SUFFIX,taobao.com
 DOMAIN-SUFFIX,alibaba.com
-DOMAIN-SUFFIX,wb.ru
-DOMAIN-SUFFIX,wbbasket.ru
-DOMAIN-SUFFIX,geobasket.ru
+DOMAIN-SUFFIX,sima-land.ru
+DOMAIN-SUFFIX,static1-sima-land.com
+DOMAIN-SUFFIX,domclick.ru
+DOMAIN-SUFFIX,cian.ru
+DOMAIN-SUFFIX,drom.ru
+DOMAIN-SUFFIX,hh.ru
 
-# Такси Максим (чат, статика и основные домены)
+# === Продукты, супермаркеты и доставка еды ===
+DOMAIN-SUFFIX,x5.ru
+DOMAIN-SUFFIX,x5static.net
+DOMAIN-SUFFIX,x5media.ru
+DOMAIN-SUFFIX,5ka.ru
+DOMAIN-SUFFIX,perekrestok.ru
+DOMAIN-SUFFIX,chizhik.club
+DOMAIN-SUFFIX,magnit.ru
+DOMAIN-SUFFIX,magnit.dev
+DOMAIN-SUFFIX,mm.ru
+DOMAIN-SUFFIX,lenta.com
+DOMAIN-SUFFIX,lenta.tech
+DOMAIN-SUFFIX,vkusvill.ru
+DOMAIN-SUFFIX,auchan.ru
+DOMAIN-SUFFIX,metro-cc.ru
+DOMAIN-SUFFIX,okeydostavka.ru
+DOMAIN-SUFFIX,dixy.ru
+DOMAIN-SUFFIX,av.ru
+DOMAIN-SUFFIX,myspar.ru
+DOMAIN-SUFFIX,samokat.ru
+DOMAIN-SUFFIX,kuper.ru
+DOMAIN-SUFFIX,sbermarket.ru
+DOMAIN-SUFFIX,dodopizza.ru
+DOMAIN-SUFFIX,dodois.io
+DOMAIN-SUFFIX,vkusnoitochka.ru
+DOMAIN-SUFFIX,burgerkingrus.ru
+
+# === Крупный ритейл (спорт, электроника, дом, одежда, дети — режут иностранный IP) ===
+DOMAIN-SUFFIX,sportmaster.ru
+DOMAIN-SUFFIX,dns-shop.ru
+DOMAIN-SUFFIX,mvideo.ru
+DOMAIN-SUFFIX,eldorado.ru
+DOMAIN-SUFFIX,citilink.ru
+DOMAIN-SUFFIX,detmir.ru
+DOMAIN-SUFFIX,lemanapro.ru
+DOMAIN-SUFFIX,leroymerlin.ru
+DOMAIN-SUFFIX,petrovich.ru
+DOMAIN-SUFFIX,vseinstrumenti.ru
+DOMAIN-SUFFIX,fix-price.com
+DOMAIN-SUFFIX,fix-price.ru
+DOMAIN-SUFFIX,lamoda.ru
+DOMAIN-SUFFIX,goldapple.ru
+DOMAIN-SUFFIX,letu.ru
+DOMAIN-SUFFIX,rivegauche.ru
+DOMAIN-SUFFIX,chitai-gorod.ru
+DOMAIN-SUFFIX,litres.ru
+DOMAIN-SUFFIX,kari.com
+DOMAIN-SUFFIX,ostin.com
+
+# === Транспорт, такси, авиа, ЖД ===
+DOMAIN-SUFFIX,rzd.ru
+DOMAIN-SUFFIX,grandtrain.ru
+DOMAIN-SUFFIX,aeroexpress.ru
+DOMAIN-SUFFIX,aeroflot.ru
+DOMAIN-SUFFIX,s7.ru
+DOMAIN-SUFFIX,pobeda.aero
+DOMAIN-SUFFIX,utair.ru
+DOMAIN-SUFFIX,uralairlines.ru
+DOMAIN-SUFFIX,tutu.ru
+DOMAIN-SUFFIX,aviasales.ru
 DOMAIN-SUFFIX,taximaxim.ru
 DOMAIN-SUFFIX,taximaxim.com
 DOMAIN-SUFFIX,taxsee.ru
 DOMAIN-SUFFIX,taxsee.com
+DOMAIN-SUFFIX,citydrive.ru
+DOMAIN-SUFFIX,starline.ru
+DOMAIN-SUFFIX,2gis.ru
+DOMAIN-SUFFIX,2gis.com
 
-# Транспорт и доставка
-DOMAIN-SUFFIX,aeroexpress.ru
+# === Доставка и логистика ===
 DOMAIN-SUFFIX,cdek.ru
 DOMAIN-SUFFIX,cdek.shopping
 DOMAIN-SUFFIX,cdek.tech
 DOMAIN-SUFFIX,russianpost.ru
 DOMAIN-SUFFIX,pochta.ru
+DOMAIN-SUFFIX,boxberry.ru
+DOMAIN-SUFFIX,dellin.ru
+DOMAIN-SUFFIX,pecom.ru
+DOMAIN-SUFFIX,fivepost.ru
+DOMAIN-SUFFIX,5post.ru
+DOMAIN-SUFFIX,dostavista.ru
 
-# Ритейл (медиа, статика, конфиги приложений)
-DOMAIN-SUFFIX,x5static.net
-DOMAIN-SUFFIX,x5media.ru
-DOMAIN-SUFFIX,lenta.tech
-DOMAIN-SUFFIX,magnit.dev
-DOMAIN-SUFFIX,sima-land.ru
-DOMAIN-SUFFIX,inappstory.ru
-DOMAIN-SUFFIX,api.mindbox.ru
-DOMAIN-SUFFIX,cdn.carrotquest.io
+# === Аптеки и медицина ===
+DOMAIN-SUFFIX,apteka.ru
+DOMAIN-SUFFIX,eapteka.ru
+DOMAIN-SUFFIX,zdravcity.ru
+DOMAIN-SUFFIX,rigla.ru
+DOMAIN-SUFFIX,planetazdorovo.ru
+DOMAIN-SUFFIX,medsi.ru
+DOMAIN-SUFFIX,invitro.ru
+DOMAIN-SUFFIX,gemotest.ru
+DOMAIN-SUFFIX,cmd-online.ru
+DOMAIN-SUFFIX,prodoctorov.ru
 
-# Тюменский транспорт
-DOMAIN-SUFFIX,tgt72.ru
-
-# МТС (облачные и служебные домены из логов)
+# === Операторы связи и провайдеры ===
+DOMAIN-SUFFIX,mts.ru
 DOMAIN-SUFFIX,mwsapis.ru
 DOMAIN-SUFFIX,mts-ws.net
 DOMAIN-SUFFIX,mobile-bb.com
+DOMAIN-SUFFIX,megafon.ru
+DOMAIN-SUFFIX,beeline.ru
+DOMAIN-SUFFIX,t2.ru
+DOMAIN-SUFFIX,tele2.ru
+DOMAIN-SUFFIX,rt.ru
+DOMAIN-SUFFIX,dom.ru
+DOMAIN-SUFFIX,ertelecom.ru
+DOMAIN-SUFFIX,motivtelecom.ru
+DOMAIN-SUFFIX,sbermobile.ru
+DOMAIN-SUFFIX,tmobile.ru
 
-# Яндекс (служебная проверка связи)
-DOMAIN-SUFFIX,network-lc.ru
-DOMAIN-SUFFIX,yango.com
-DOMAIN-SUFFIX,yantp.net
+# === Онлайн-кинотеатры и сервисы РФ из белого списка ===
+DOMAIN-SUFFIX,rutube.ru
+DOMAIN-SUFFIX,okko.tv
+DOMAIN-SUFFIX,ivi.ru
+DOMAIN-SUFFIX,premier.one
+DOMAIN-SUFFIX,wink.ru
+DOMAIN-SUFFIX,kion.ru
+DOMAIN-SUFFIX,gismeteo.ru
+DOMAIN-SUFFIX,kontur.ru
+DOMAIN-SUFFIX,sbis.ru
+DOMAIN-SUFFIX,tensor.ru
+DOMAIN-SUFFIX,evotor.ru
+DOMAIN-SUFFIX,chestnyznak.ru
+DOMAIN-SUFFIX,crpt.ru
 
-# ВК / MAX / Mail.ru (закрытие утечек и страховка от поштучных sun*-шардов)
-DOMAIN-SUFFIX,apptracer.ru
-DOMAIN-SUFFIX,studilka.ru
-DOMAIN-SUFFIX,userapi.com
-DOMAIN-SUFFIX,vk.com
-DOMAIN-SUFFIX,vk.me
-DOMAIN-SUFFIX,mycdn.me
-DOMAIN-SUFFIX,vk-cdn.net
-
-# 2ГИС
-DOMAIN-SUFFIX,2gis.ru
-DOMAIN-SUFFIX,2gis.com
-
-# Синхронизация времени (убираем UDP-таймауты в прокси)
+# === Общая инфраструктура приложений РФ и время ===
+DOMAIN-SUFFIX,inappstory.ru
+DOMAIN-SUFFIX,mindbox.ru
+DOMAIN-SUFFIX,carrotquest.io
 DOMAIN-SUFFIX,pool.ntp.org
