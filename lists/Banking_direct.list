@@ -51,6 +51,10 @@ DOMAIN-SUFFIX,ncc-qccp.com
 
 # WB Банк / WB Кошелёк
 DOMAIN-SUFFIX,paywb.com
+DOMAIN-SUFFIX,wbpay.ru
+
+# Антифрод Kaspersky Fraud Prevention (банки и ритейл РФ)
+DOMAIN-SUFFIX,kaspersky-labs.com
 
 # Проверка российских сертификатов НУЦ Минцифры (банки, Госуслуги, Ozon Банк)
 DOMAIN-SUFFIX,voskhod.ru
@@ -106,6 +110,7 @@ DOMAIN-SUFFIX,spasibo.digital
 DOMAIN-SUFFIX,spasibo.market
 
 # Т-Банк / Тинькофф
+DOMAIN-SUFFIX,t-bank-app.ru
 DOMAIN-SUFFIX,tbank.ru
 DOMAIN-SUFFIX,tinkoff.ru
 DOMAIN-SUFFIX,tcsbank.ru

@@ -20,6 +20,24 @@ DOMAIN-SUFFIX,taximaxim.com
 DOMAIN-SUFFIX,taxsee.ru
 DOMAIN-SUFFIX,taxsee.com
 
+# Транспорт и доставка
+DOMAIN-SUFFIX,aeroexpress.ru
+DOMAIN-SUFFIX,cdek.ru
+DOMAIN-SUFFIX,cdek.shopping
+DOMAIN-SUFFIX,cdek.tech
+DOMAIN-SUFFIX,russianpost.ru
+DOMAIN-SUFFIX,pochta.ru
+
+# Ритейл (медиа, статика, конфиги приложений)
+DOMAIN-SUFFIX,x5static.net
+DOMAIN-SUFFIX,x5media.ru
+DOMAIN-SUFFIX,lenta.tech
+DOMAIN-SUFFIX,magnit.dev
+DOMAIN-SUFFIX,sima-land.ru
+DOMAIN-SUFFIX,inappstory.ru
+DOMAIN-SUFFIX,api.mindbox.ru
+DOMAIN-SUFFIX,cdn.carrotquest.io
+
 # Тюменский транспорт
 DOMAIN-SUFFIX,tgt72.ru
 
