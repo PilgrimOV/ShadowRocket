@@ -48,6 +48,9 @@ DOMAIN-SUFFIX,nationalclearingcenter.com
 DOMAIN-SUFFIX,nationalclearingcentre.com
 DOMAIN-SUFFIX,ncc-qccp.com
 
+# WB Банк / WB Кошелёк
+DOMAIN-SUFFIX,paywb.com
+
 # ВТБ
 DOMAIN-SUFFIX,sbpvtb.ru
 DOMAIN-SUFFIX,vtb.ru

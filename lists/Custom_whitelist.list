@@ -11,6 +11,8 @@ DOMAIN-SUFFIX,alicdn.com
 DOMAIN-SUFFIX,taobao.com
 DOMAIN-SUFFIX,alibaba.com
 DOMAIN-SUFFIX,wb.ru
+DOMAIN-SUFFIX,wbbasket.ru
+DOMAIN-SUFFIX,geobasket.ru
 
 # Такси Максим (чат, статика и основные домены)
 DOMAIN-SUFFIX,taximaxim.ru
@@ -28,6 +30,7 @@ DOMAIN-SUFFIX,mobile-bb.com
 
 # Яндекс (служебная проверка связи)
 DOMAIN-SUFFIX,network-lc.ru
+DOMAIN-SUFFIX,yango.com
 
 # ВК / MAX / Mail.ru (закрытие утечек и страховка от поштучных sun*-шардов)
 DOMAIN-SUFFIX,apptracer.ru
@@ -41,3 +44,6 @@ DOMAIN-SUFFIX,vk-cdn.net
 # 2ГИС
 DOMAIN-SUFFIX,2gis.ru
 DOMAIN-SUFFIX,2gis.com
+
+# Синхронизация времени (убираем UDP-таймауты в прокси)
+DOMAIN-SUFFIX,pool.ntp.org
