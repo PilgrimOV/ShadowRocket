@@ -6,13 +6,6 @@ DOMAIN-SUFFIX,x.ai
 DOMAIN-SUFFIX,claude.ai
 DOMAIN-SUFFIX,anthropic.com
 
-# Qwen и Alibaba Cloud
-DOMAIN-SUFFIX,qwen.ai
-DOMAIN-SUFFIX,cdn.qwenlm.ai
-DOMAIN-SUFFIX,tongyi.aliyun.com
-DOMAIN-SUFFIX,aliyuncs.com
-DOMAIN-SUFFIX,alicdn.com
-
 # Шахматы
 DOMAIN-SUFFIX,chess.com
 DOMAIN-SUFFIX,chesscomfiles.com
