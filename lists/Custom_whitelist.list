@@ -31,6 +31,7 @@ DOMAIN-SUFFIX,mobile-bb.com
 # Яндекс (служебная проверка связи)
 DOMAIN-SUFFIX,network-lc.ru
 DOMAIN-SUFFIX,yango.com
+DOMAIN-SUFFIX,yantp.net
 
 # ВК / MAX / Mail.ru (закрытие утечек и страховка от поштучных sun*-шардов)
 DOMAIN-SUFFIX,apptracer.ru

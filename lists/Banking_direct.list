@@ -21,6 +21,7 @@ DOMAIN-SUFFIX,ebs.ru
 DOMAIN,bio.rt.ru
 
 # Платёжные шлюзы, эквайринг, переводы РФ
+DOMAIN-SUFFIX,spaymentsplus.ru
 DOMAIN-SUFFIX,crrpay.ru
 DOMAIN-SUFFIX,yoomoney.ru
 DOMAIN-SUFFIX,yookassa.ru
@@ -50,6 +51,9 @@ DOMAIN-SUFFIX,ncc-qccp.com
 
 # WB Банк / WB Кошелёк
 DOMAIN-SUFFIX,paywb.com
+
+# Проверка российских сертификатов НУЦ Минцифры (банки, Госуслуги, Ozon Банк)
+DOMAIN-SUFFIX,voskhod.ru
 
 # ВТБ
 DOMAIN-SUFFIX,sbpvtb.ru
