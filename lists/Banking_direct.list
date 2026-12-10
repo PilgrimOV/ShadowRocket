@@ -21,6 +21,7 @@ DOMAIN-SUFFIX,ebs.ru
 DOMAIN,bio.rt.ru
 
 # Платёжные шлюзы, эквайринг, переводы РФ
+DOMAIN-SUFFIX,crrpay.ru
 DOMAIN-SUFFIX,yoomoney.ru
 DOMAIN-SUFFIX,yookassa.ru
 DOMAIN-SUFFIX,robokassa.ru
