@@ -1,19 +1,7 @@
-# Custom_direct.list — проверенные российские сервисы DIRECT
-# Generated: 2026-06-04
-# Shadowrocket rules
+# Custom_direct.list — российские сервисы и не-.ru домены РФ (DIRECT)
 
-# Яндекс / Yandex / Yango
-DOMAIN-SUFFIX,clstorage.net
-DOMAIN-SUFFIX,meteum.ai
-DOMAIN-SUFFIX,shedevrum.ai
-DOMAIN-SUFFIX,sourcecraft.dev
-DOMAIN-SUFFIX,static-storage.net
-DOMAIN-SUFFIX,turbopages.org
-DOMAIN-SUFFIX,webvisor.com
-DOMAIN-SUFFIX,webvisor.org
-DOMAIN-SUFFIX,ya.cc
-DOMAIN-SUFFIX,yads.tech
-DOMAIN-SUFFIX,yandex-bank.net
+# Яндекс и Yango
+DOMAIN-SUFFIX,yandex
 DOMAIN-SUFFIX,yandex.aero
 DOMAIN-SUFFIX,yandex.asia
 DOMAIN-SUFFIX,yandex.az
@@ -47,6 +35,7 @@ DOMAIN-SUFFIX,yandex.tm
 DOMAIN-SUFFIX,yandex.tr
 DOMAIN-SUFFIX,yandex.ua
 DOMAIN-SUFFIX,yandex.uz
+DOMAIN-SUFFIX,yandex-bank.net
 DOMAIN-SUFFIX,yandexadexchange.net
 DOMAIN-SUFFIX,yandexcloud.net
 DOMAIN-SUFFIX,yandexcom.net
@@ -54,10 +43,11 @@ DOMAIN-SUFFIX,yandexgo.com
 DOMAIN-SUFFIX,yandexmetrica.com
 DOMAIN-SUFFIX,yandexwebcache.net
 DOMAIN-SUFFIX,yandexwebcache.org
-DOMAIN-SUFFIX,yango-ads.com
-DOMAIN-SUFFIX,yango-b2b.com
-DOMAIN-SUFFIX,yango-team.com
-DOMAIN-SUFFIX,yango-tech.com
+DOMAIN-SUFFIX,yastat.net
+DOMAIN-SUFFIX,yastatic.net
+DOMAIN-SUFFIX,yantp.net
+DOMAIN-SUFFIX,ya.cc
+DOMAIN-SUFFIX,yads.tech
 DOMAIN-SUFFIX,yango.africa
 DOMAIN-SUFFIX,yango.ao
 DOMAIN-SUFFIX,yango.bh
@@ -67,51 +57,21 @@ DOMAIN-SUFFIX,yango.fi
 DOMAIN-SUFFIX,yango.qa
 DOMAIN-SUFFIX,yango.taxi
 DOMAIN-SUFFIX,yango.tech
+DOMAIN-SUFFIX,yango-ads.com
+DOMAIN-SUFFIX,yango-b2b.com
+DOMAIN-SUFFIX,yango-team.com
+DOMAIN-SUFFIX,yango-tech.com
 DOMAIN-SUFFIX,yangofellowship.com
-DOMAIN-SUFFIX,yastat.net
-DOMAIN-SUFFIX,yastatic.net
+DOMAIN-SUFFIX,clstorage.net
+DOMAIN-SUFFIX,meteum.ai
+DOMAIN-SUFFIX,shedevrum.ai
+DOMAIN-SUFFIX,sourcecraft.dev
+DOMAIN-SUFFIX,static-storage.net
+DOMAIN-SUFFIX,turbopages.org
+DOMAIN-SUFFIX,webvisor.com
+DOMAIN-SUFFIX,webvisor.org
 
-# VK / Mail.ru / OK / RuStore / MAX / VK Pay
-DOMAIN-SUFFIX,armgs.team
-DOMAIN-SUFFIX,attachmy.com
-DOMAIN-SUFFIX,bargipsy.com
-DOMAIN-SUFFIX,bizmrg.com
-DOMAIN-SUFFIX,boosty.to
-DOMAIN-SUFFIX,cdn-vk.net
-DOMAIN-SUFFIX,datacloudmy.com
-DOMAIN-SUFFIX,dev-my.com
-DOMAIN-SUFFIX,donationalerts.com
-DOMAIN-SUFFIX,lovina.app
-DOMAIN-SUFFIX,mcs.st
-DOMAIN-SUFFIX,memealerts.com
-DOMAIN-SUFFIX,movika.com
-DOMAIN-SUFFIX,mpgw-my.com
-DOMAIN-SUFFIX,mradx.net
-DOMAIN-SUFFIX,mvk.com
-DOMAIN-SUFFIX,myadx.net
-DOMAIN-SUFFIX,mycdn.me
-DOMAIN-SUFFIX,mytopf.com
-DOMAIN-SUFFIX,mytrk.link
-DOMAIN-SUFFIX,odnoklasniki.by
-DOMAIN-SUFFIX,odnoklasniki.ua
-DOMAIN-SUFFIX,odnoklassniki.am
-DOMAIN-SUFFIX,odnoklassniki.by
-DOMAIN-SUFFIX,odnoklassniki.co.ee
-DOMAIN-SUFFIX,odnoklassniki.eu
-DOMAIN-SUFFIX,odnoklassniki.lv
-DOMAIN-SUFFIX,odnoklassniki.tj
-DOMAIN-SUFFIX,ok.me
-DOMAIN-SUFFIX,okl.lt
-DOMAIN-SUFFIX,rustore.team
-DOMAIN-SUFFIX,rustore.tv
-DOMAIN-SUFFIX,smailru.net
-DOMAIN-SUFFIX,staticmy.com
-DOMAIN-SUFFIX,tamtam.chat
-DOMAIN-SUFFIX,userapi.com
-DOMAIN-SUFFIX,vk-apps.com
-DOMAIN-SUFFIX,vk-cdn.me
-DOMAIN-SUFFIX,vk-cdn.net
-DOMAIN-SUFFIX,vk-portal.net
+# ВК, Mail.ru, OK, RuStore и MAX
 DOMAIN-SUFFIX,vk.cc
 DOMAIN-SUFFIX,vk.com
 DOMAIN-SUFFIX,vk.company
@@ -120,6 +80,12 @@ DOMAIN-SUFFIX,vk.kz
 DOMAIN-SUFFIX,vk.link
 DOMAIN-SUFFIX,vk.me
 DOMAIN-SUFFIX,vk.team
+DOMAIN-SUFFIX,vk-apps.com
+DOMAIN-SUFFIX,vk-cdn.me
+DOMAIN-SUFFIX,vk-cdn.net
+DOMAIN-SUFFIX,vk-portal.net
+DOMAIN-SUFFIX,cdn-vk.net
+DOMAIN-SUFFIX,userapi.com
 DOMAIN-SUFFIX,vkcache.com
 DOMAIN-SUFFIX,vkcdnservice.com
 DOMAIN-SUFFIX,vkclips.app
@@ -141,14 +107,48 @@ DOMAIN-SUFFIX,vkuservideo.com
 DOMAIN-SUFFIX,vkuservideo.net
 DOMAIN-SUFFIX,vkworkspace.kz
 DOMAIN-SUFFIX,vmailru.net
+DOMAIN-SUFFIX,smailru.net
+DOMAIN-SUFFIX,mvk.com
+DOMAIN-SUFFIX,ok.me
+DOMAIN-SUFFIX,okl.lt
+DOMAIN-SUFFIX,odnoklasniki.by
+DOMAIN-SUFFIX,odnoklasniki.ua
+DOMAIN-SUFFIX,odnoklassniki.am
+DOMAIN-SUFFIX,odnoklassniki.by
+DOMAIN-SUFFIX,odnoklassniki.co.ee
+DOMAIN-SUFFIX,odnoklassniki.eu
+DOMAIN-SUFFIX,odnoklassniki.lv
+DOMAIN-SUFFIX,odnoklassniki.tj
+DOMAIN-SUFFIX,rustore.team
+DOMAIN-SUFFIX,rustore.tv
+DOMAIN-SUFFIX,mycdn.me
+DOMAIN-SUFFIX,myadx.net
+DOMAIN-SUFFIX,mradx.net
+DOMAIN-SUFFIX,mytopf.com
+DOMAIN-SUFFIX,mytrk.link
+DOMAIN-SUFFIX,attachmy.com
+DOMAIN-SUFFIX,datacloudmy.com
+DOMAIN-SUFFIX,dev-my.com
+DOMAIN-SUFFIX,mpgw-my.com
+DOMAIN-SUFFIX,staticmy.com
+DOMAIN-SUFFIX,bizmrg.com
+DOMAIN-SUFFIX,mcs.st
+DOMAIN-SUFFIX,armgs.team
+DOMAIN-SUFFIX,bargipsy.com
+DOMAIN-SUFFIX,boosty.to
+DOMAIN-SUFFIX,donationalerts.com
+DOMAIN-SUFFIX,lovina.app
+DOMAIN-SUFFIX,memealerts.com
+DOMAIN-SUFFIX,movika.com
+DOMAIN-SUFFIX,tamtam.chat
 DOMAIN-SUFFIX,youla.io
 DOMAIN-SUFFIX,yclients.com
 
-# 2GIS / карты / транспорт
-DOMAIN-SUFFIX,2gis.by
+# Карты, транспорт и путешествия
 DOMAIN-SUFFIX,2gis.ae
 DOMAIN-SUFFIX,2gis.am
 DOMAIN-SUFFIX,2gis.az
+DOMAIN-SUFFIX,2gis.by
 DOMAIN-SUFFIX,2gis.com
 DOMAIN-SUFFIX,2gis.com.cy
 DOMAIN-SUFFIX,2gis.cz
@@ -160,16 +160,20 @@ DOMAIN-SUFFIX,2gis.tj
 DOMAIN-SUFFIX,2gis.ua
 DOMAIN-SUFFIX,2gis.uz
 DOMAIN-SUFFIX,mosmetro.tech
+DOMAIN-SUFFIX,pobeda.aero
 DOMAIN-SUFFIX,pobeda.page
+DOMAIN-SUFFIX,aviasales.com
+DOMAIN-SUFFIX,avs.io
+DOMAIN-SUFFIX,bronevik.com
+DOMAIN-SUFFIX,level.travel
+DOMAIN-SUFFIX,sputnik8.com
 DOMAIN-SUFFIX,rostaxi.org
+DOMAIN-SUFFIX,taximaxim.com
 DOMAIN-SUFFIX,taxsee.com
 DOMAIN-SUFFIX,whoosh.bike
 DOMAIN-SUFFIX,youdrive.today
 
-# Маркетплейсы / доставка
-DOMAIN-SUFFIX,5post.market
-DOMAIN-SUFFIX,avito.st
-DOMAIN-SUFFIX,cdek.shopping
+# Маркетплейсы и доставка
 DOMAIN-SUFFIX,ozon.by
 DOMAIN-SUFFIX,ozon.com
 DOMAIN-SUFFIX,ozon.com.by
@@ -188,15 +192,6 @@ DOMAIN-SUFFIX,ozonru.com
 DOMAIN-SUFFIX,ozonru.eu
 DOMAIN-SUFFIX,ozonru.me
 DOMAIN-SUFFIX,ozonusercontent.com
-DOMAIN-SUFFIX,paywb.com
-DOMAIN-SUFFIX,rwbautomation.tech
-DOMAIN-SUFFIX,wb.am
-DOMAIN-SUFFIX,wb.kg
-DOMAIN-SUFFIX,wb.kz
-DOMAIN-SUFFIX,wbautomation.tech
-DOMAIN-SUFFIX,wbstatic.net
-DOMAIN-SUFFIX,wbwh.tech
-DOMAIN-SUFFIX,wibes.com
 DOMAIN-SUFFIX,wildberries.am
 DOMAIN-SUFFIX,wildberries.co.il
 DOMAIN-SUFFIX,wildberries.es
@@ -208,30 +203,29 @@ DOMAIN-SUFFIX,wildberries.lt
 DOMAIN-SUFFIX,wildberries.tj
 DOMAIN-SUFFIX,wildberries.tm
 DOMAIN-SUFFIX,wildberries.uz
+DOMAIN-SUFFIX,wb.am
+DOMAIN-SUFFIX,wb.kg
+DOMAIN-SUFFIX,wb.kz
+DOMAIN-SUFFIX,wbautomation.tech
+DOMAIN-SUFFIX,rwbautomation.tech
+DOMAIN-SUFFIX,wbstatic.net
+DOMAIN-SUFFIX,wbwh.tech
+DOMAIN-SUFFIX,paywb.com
+DOMAIN-SUFFIX,wibes.com
+DOMAIN-SUFFIX,avito.st
+DOMAIN-SUFFIX,aliexpress.com
+DOMAIN-SUFFIX,aliexpress-media.com
+DOMAIN-SUFFIX,aestatic.net
+DOMAIN-SUFFIX,aliapp.org
+DOMAIN-SUFFIX,taobao.com
+DOMAIN-SUFFIX,alibaba.com
+DOMAIN-SUFFIX,static1-sima-land.com
+DOMAIN-SUFFIX,cdek.shopping
+DOMAIN-SUFFIX,cdek.tech
+DOMAIN-SUFFIX,5post.market
 DOMAIN-SUFFIX,xn--90ab.com
 
-# Магазины / еда / розница / путешествия
-DOMAIN-SUFFIX,aviasales.com
-DOMAIN-SUFFIX,avs.io
-DOMAIN-SUFFIX,bronevik.com
-DOMAIN-SUFFIX,chizhik.club
-DOMAIN-SUFFIX,dodois.com
-DOMAIN-SUFFIX,dodois.io
-DOMAIN-SUFFIX,dodopizza.com
-DOMAIN-SUFFIX,dodostatic.net
-DOMAIN-SUFFIX,evrasia.rest
-DOMAIN-SUFFIX,fix-price.com
-DOMAIN-SUFFIX,lenta.com
-DOMAIN-SUFFIX,lenta.tech
-DOMAIN-SUFFIX,level.travel
-DOMAIN-SUFFIX,lmru.tech
-DOMAIN-SUFFIX,magnit.com
-DOMAIN-SUFFIX,okolo.app
-DOMAIN-SUFFIX,oskelly.co
-DOMAIN-SUFFIX,perekrestok.com
-DOMAIN-SUFFIX,sokolov.io
-DOMAIN-SUFFIX,uni.rest
-DOMAIN-SUFFIX,unirest.tech
+# Магазины, еда и ритейл
 DOMAIN-SUFFIX,x5.ai
 DOMAIN-SUFFIX,x5.com
 DOMAIN-SUFFIX,x5.digital
@@ -240,8 +234,28 @@ DOMAIN-SUFFIX,x5.media
 DOMAIN-SUFFIX,x5.team
 DOMAIN-SUFFIX,x5.tech
 DOMAIN-SUFFIX,x5static.net
+DOMAIN-SUFFIX,perekrestok.com
+DOMAIN-SUFFIX,chizhik.club
+DOMAIN-SUFFIX,magnit.com
+DOMAIN-SUFFIX,magnit.dev
+DOMAIN-SUFFIX,lenta.com
+DOMAIN-SUFFIX,lenta.tech
+DOMAIN-SUFFIX,dodois.com
+DOMAIN-SUFFIX,dodois.io
+DOMAIN-SUFFIX,dodopizza.com
+DOMAIN-SUFFIX,dodostatic.net
+DOMAIN-SUFFIX,evrasia.rest
+DOMAIN-SUFFIX,uni.rest
+DOMAIN-SUFFIX,unirest.tech
+DOMAIN-SUFFIX,okolo.app
+DOMAIN-SUFFIX,fix-price.com
+DOMAIN-SUFFIX,lmru.tech
+DOMAIN-SUFFIX,kari.com
+DOMAIN-SUFFIX,ostin.com
+DOMAIN-SUFFIX,oskelly.co
+DOMAIN-SUFFIX,sokolov.io
 
-# Медицина / социальные / общественные
+# Медицина и общественные сервисы
 DOMAIN-SUFFIX,anytimeru.com
 DOMAIN-SUFFIX,eaptechka.online
 DOMAIN-SUFFIX,emias.info
@@ -260,7 +274,7 @@ DOMAIN-SUFFIX,megafon.com
 DOMAIN-SUFFIX,mobile-bb.com
 DOMAIN-SUFFIX,mts-ws.net
 
-# Стриминг / ТВ / музыка
+# Кинотеатры, ТВ и музыка
 DOMAIN-SUFFIX,24h.tv
 DOMAIN-SUFFIX,beeline.tv
 DOMAIN-SUFFIX,cdnvideohub.com
@@ -274,12 +288,13 @@ DOMAIN-SUFFIX,okkoapi.tv
 DOMAIN-SUFFIX,premier.one
 DOMAIN-SUFFIX,promodj.com
 DOMAIN-SUFFIX,smotreshka.tv
+DOMAIN-SUFFIX,strmerce.live
 DOMAIN-SUFFIX,trbcdn.net
 DOMAIN-SUFFIX,wink.am
 DOMAIN-SUFFIX,zvuk-b2b.com
 DOMAIN-SUFFIX,zvuk.com
 
-# Работа / образование
+# Работа и образование
 DOMAIN-SUFFIX,algoritmika.org
 DOMAIN-SUFFIX,cups.online
 DOMAIN-SUFFIX,hh.by
@@ -293,11 +308,12 @@ DOMAIN-SUFFIX,umschool.net
 DOMAIN-SUFFIX,viqeo.tv
 DOMAIN-SUFFIX,viqeotv.com
 
-# Хостинг / облака / CDN / российская инфраструктура
+# Облака, хостинг и инфраструктура РФ
 DOMAIN-SUFFIX,1cfresh.com
 DOMAIN-SUFFIX,1internet.tv
 DOMAIN-SUFFIX,beget.com
 DOMAIN-SUFFIX,bitrix.info
+DOMAIN-SUFFIX,carrotquest.io
 DOMAIN-SUFFIX,cloudru.cn
 DOMAIN-SUFFIX,kontur-inc.com
 DOMAIN-SUFFIX,kontur.host
@@ -318,8 +334,9 @@ DOMAIN-SUFFIX,timeweb.cloud
 DOMAIN-SUFFIX,timeweb.com
 DOMAIN-SUFFIX,vscale.blog
 DOMAIN-SUFFIX,vscale.io
+DOMAIN-SUFFIX,pool.ntp.org
 
-# Кибербезопасность / российское ПО
+# Кибербезопасность и российское ПО
 DOMAIN-SUFFIX,drweb.com
 DOMAIN-SUFFIX,f6.dev
 DOMAIN-SUFFIX,f6.security
@@ -329,7 +346,7 @@ DOMAIN-SUFFIX,kaspersky.com
 DOMAIN-SUFFIX,myoffice.team
 DOMAIN-SUFFIX,tarantool.io
 
-# Разные
+# Разное
 DOMAIN-SUFFIX,models.dev
 DOMAIN-SUFFIX,opencode.ai
 DOMAIN-SUFFIX,ldxp.cn

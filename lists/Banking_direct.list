@@ -1,15 +1,14 @@
-# Banking_direct.list — банки, платежи, госинфраструктура DIRECT
-# Updated: 2026-12-10
-# Shadowrocket rules
+# Banking_direct.list — банки, платежи и госинфраструктура РФ (DIRECT)
 
-# Госуслуги / государственные сайты / регулятор
+# Госуслуги, госорганы и регулятор
 DOMAIN-SUFFIX,gov.ru
 DOMAIN-SUFFIX,gosuslugi.ru
+DOMAIN-SUFFIX,goskey.ru
 DOMAIN-SUFFIX,nalog.ru
 DOMAIN-SUFFIX,cbr.ru
 DOMAIN-SUFFIX,mos.ru
 
-# Национальная платёжная инфраструктура / Мир / СБП / биометрия
+# НСПК, Мир, СБП и биометрия
 DOMAIN-SUFFIX,nspk.ru
 DOMAIN-SUFFIX,nspk.com
 DOMAIN-SUFFIX,mironline.ru
@@ -20,7 +19,7 @@ DOMAIN-SUFFIX,mir-platform.ru
 DOMAIN-SUFFIX,ebs.ru
 DOMAIN,bio.rt.ru
 
-# Платёжные шлюзы, эквайринг, переводы РФ
+# Платёжные шлюзы, эквайринг и переводы
 DOMAIN-SUFFIX,spaymentsplus.ru
 DOMAIN-SUFFIX,crrpay.ru
 DOMAIN-SUFFIX,yoomoney.ru
@@ -43,53 +42,24 @@ DOMAIN-SUFFIX,perevodkorona.com
 DOMAIN-SUFFIX,koshelek.app
 DOMAIN-SUFFIX,netmonet.co
 
-# Биржевая / клиринговая инфраструктура
+# Биржа, клиринг и Финуслуги
 DOMAIN-SUFFIX,moex.com
+DOMAIN-SUFFIX,finuslugi.ru
 DOMAIN-SUFFIX,nationalclearingcenter.com
 DOMAIN-SUFFIX,nationalclearingcentre.com
 DOMAIN-SUFFIX,ncc-qccp.com
 
-# WB Банк / WB Кошелёк
-DOMAIN-SUFFIX,paywb.com
-DOMAIN-SUFFIX,wbpay.ru
-
-# Антифрод Kaspersky Fraud Prevention (банки и ритейл РФ)
-DOMAIN-SUFFIX,kaspersky-labs.com
-
-# Проверка российских сертификатов НУЦ Минцифры (банки, Госуслуги, Ozon Банк)
+# Антифрод и сертификаты РФ
 DOMAIN-SUFFIX,voskhod.ru
-
-# ВТБ
-DOMAIN-SUFFIX,sbpvtb.ru
-DOMAIN-SUFFIX,vtb.ru
-DOMAIN-SUFFIX,vtb.com
-DOMAIN-SUFFIX,vtb24.ru
-# втб.рф
-DOMAIN-SUFFIX,xn--90ab2c.xn--p1ai
-DOMAIN-SUFFIX,vtb.promo
-DOMAIN-SUFFIX,vtb-auto.ru
-DOMAIN-SUFFIX,vtbrussia.ru
-DOMAIN-SUFFIX,vtbstrana.ru
-DOMAIN-SUFFIX,vtbcareer.com
-DOMAIN-SUFFIX,vtb-direct.com
-DOMAIN-SUFFIX,vtb-russia.com
-DOMAIN-SUFFIX,vtb.bank.in
-DOMAIN-SUFFIX,vtb.digital
-DOMAIN-SUFFIX,vtb24.com
-DOMAIN-SUFFIX,vtbglobalperspectives.com
-DOMAIN-SUFFIX,vtbindia.com
-DOMAIN-SUFFIX,vtbpartners.com
-DOMAIN-SUFFIX,vtbrussia.com
-DOMAIN-SUFFIX,f6.security
-DOMAIN-SUFFIX,loonabrowser.ru
+DOMAIN-SUFFIX,kaspersky-labs.com
 DOMAIN-SUFFIX,facct.ru
+DOMAIN-SUFFIX,f6.security
 
 # Сбер
 DOMAIN-SUFFIX,sber.ru
 DOMAIN-SUFFIX,sberbank.ru
 DOMAIN-SUFFIX,sberbank.com
 DOMAIN-SUFFIX,sbrf.ru
-# сбербанк.рф
 DOMAIN-SUFFIX,xn--80abap1arsf.xn--p1ai
 DOMAIN-SUFFIX,sberbusiness.ru
 DOMAIN-SUFFIX,sberbankaktivno.ru
@@ -106,12 +76,37 @@ DOMAIN-SUFFIX,sbercloud.tech
 DOMAIN-SUFFIX,sberdocs.com
 DOMAIN-SUFFIX,sberfinance.net
 DOMAIN-SUFFIX,sberlabs.com
+DOMAIN-SUFFIX,sberdevices.ru
+DOMAIN-SUFFIX,sberbank-ast.ru
 DOMAIN-SUFFIX,spasibo.digital
 DOMAIN-SUFFIX,spasibo.market
 
-# Т-Банк / Тинькофф
-DOMAIN-SUFFIX,t-bank-app.ru
+# ВТБ
+DOMAIN-SUFFIX,vtb.ru
+DOMAIN-SUFFIX,vtb.com
+DOMAIN-SUFFIX,vtb24.ru
+DOMAIN-SUFFIX,vtb24.com
+DOMAIN-SUFFIX,xn--90ab2c.xn--p1ai
+DOMAIN-SUFFIX,sbpvtb.ru
+DOMAIN-SUFFIX,vtb.promo
+DOMAIN-SUFFIX,vtb-auto.ru
+DOMAIN-SUFFIX,vtbrussia.ru
+DOMAIN-SUFFIX,vtbstrana.ru
+DOMAIN-SUFFIX,vtbcareer.com
+DOMAIN-SUFFIX,vtb-direct.com
+DOMAIN-SUFFIX,vtb-russia.com
+DOMAIN-SUFFIX,vtb.bank.in
+DOMAIN-SUFFIX,vtb.digital
+DOMAIN-SUFFIX,vtbglobalperspectives.com
+DOMAIN-SUFFIX,vtbindia.com
+DOMAIN-SUFFIX,vtbpartners.com
+DOMAIN-SUFFIX,vtbrussia.com
+DOMAIN-SUFFIX,loonabrowser.ru
+
+# Т-Банк
 DOMAIN-SUFFIX,tbank.ru
+DOMAIN-SUFFIX,t-bank-app.ru
+DOMAIN-SUFFIX,tbank-online.com
 DOMAIN-SUFFIX,tinkoff.ru
 DOMAIN-SUFFIX,tcsbank.ru
 DOMAIN-SUFFIX,cdn-tinkoff.ru
@@ -128,13 +123,13 @@ DOMAIN-SUFFIX,tinkoff.ai
 DOMAIN-SUFFIX,tinkoffdigital.com
 DOMAIN-SUFFIX,tinkoffgroup.com
 DOMAIN-SUFFIX,tinkoffmobile.com
-DOMAIN-SUFFIX,tbank-online.com
 
 # Альфа-Банк
 DOMAIN-SUFFIX,alfabank.ru
 DOMAIN-SUFFIX,alfa-bank.ru
 DOMAIN-SUFFIX,alfabank.com
 DOMAIN-SUFFIX,alfa-bank.com
+DOMAIN-SUFFIX,servicecdn.ru
 DOMAIN-SUFFIX,alfa-finance.com
 DOMAIN-SUFFIX,alfa-fx.com
 DOMAIN-SUFFIX,alfa-pc.com
@@ -154,7 +149,7 @@ DOMAIN-SUFFIX,gazprombank.com
 DOMAIN-SUFFIX,gazprombank.investments
 DOMAIN-SUFFIX,gazprombank.tech
 
-# Совкомбанк / Халва
+# Совкомбанк и Халва
 DOMAIN-SUFFIX,sovcombank.ru
 DOMAIN-SUFFIX,sovcombank.com
 DOMAIN-SUFFIX,sovcombank.business
@@ -170,11 +165,20 @@ DOMAIN-SUFFIX,halva.tel
 
 # Россельхозбанк
 DOMAIN-SUFFIX,rshb.ru
-# россельхозбанк.рф
 DOMAIN-SUFFIX,xn--80ablircrccqma8cwf.xn--p1ai
 DOMAIN-SUFFIX,rshb.pro
 
-# Другие системно значимые банки РФ
+# Банки экосистем (Ozon, WB, Яндекс, МТС)
+DOMAIN,finance.ozon.ru
+DOMAIN-SUFFIX,ozonbankdocs.ru
+DOMAIN-SUFFIX,paywb.com
+DOMAIN-SUFFIX,wbpay.ru
+DOMAIN,bank.yandex.ru
+DOMAIN-SUFFIX,mtsbank.ru
+DOMAIN-SUFFIX,mtsdengi.ru
+DOMAIN-SUFFIX,dbo-dengi.online
+
+# Другие системно значимые банки
 DOMAIN-SUFFIX,mkb.ru
 DOMAIN-SUFFIX,psbank.ru
 DOMAIN-SUFFIX,psbinvest.ru
@@ -186,16 +190,13 @@ DOMAIN-SUFFIX,domrfbank.ru
 DOMAIN-SUFFIX,unicredit.ru
 DOMAIN-SUFFIX,unicreditbank.ru
 
-# Другие частые банки / банковские сервисы
+# Прочие банки и банковские сервисы
 DOMAIN-SUFFIX,pochtabank.ru
 DOMAIN-SUFFIX,open.ru
 DOMAIN-SUFFIX,openbank.ru
 DOMAIN-SUFFIX,rosbank.ru
 DOMAIN-SUFFIX,rosbank-auto.ru
 DOMAIN-SUFFIX,rosbank-dom.ru
-DOMAIN-SUFFIX,mtsbank.ru
-DOMAIN-SUFFIX,mtsdengi.ru
-DOMAIN-SUFFIX,dbo-dengi.online
 DOMAIN-SUFFIX,otpbank.ru
 DOMAIN-SUFFIX,rencredit.ru
 DOMAIN-SUFFIX,homecredit.ru
@@ -230,6 +231,7 @@ DOMAIN-SUFFIX,modulbank.ru
 DOMAIN-SUFFIX,blanc.ru
 DOMAIN-SUFFIX,tochka.com
 DOMAIN,open.tochka.com
+DOMAIN-SUFFIX,tochka-tech.com
 DOMAIN,bank.bcs.ru
 DOMAIN-SUFFIX,bcs-bank.com
 DOMAIN-SUFFIX,sfera.ru
@@ -270,16 +272,3 @@ DOMAIN-SUFFIX,jtbank.ru
 DOMAIN-SUFFIX,resocreditbank.ru
 DOMAIN-SUFFIX,bank131.com
 DOMAIN-SUFFIX,alefbank.com
-DOMAIN-SUFFIX,tochka-tech.com
-DOMAIN-SUFFIX,ozonbankdocs.ru
-DOMAIN,finance.ozon.ru
-DOMAIN,bank.yandex.ru
-
-# Финуслуги (Мосбиржа) и Госключ
-DOMAIN-SUFFIX,finuslugi.ru
-DOMAIN-SUFFIX,goskey.ru
-
-# CDN Альфа-Банка и сервисы Т-Банка / Сбера
-DOMAIN-SUFFIX,servicecdn.ru
-DOMAIN-SUFFIX,sberdevices.ru
-DOMAIN-SUFFIX,sberbank-ast.ru

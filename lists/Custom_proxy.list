@@ -1,16 +1,4 @@
-# Шахматы
-DOMAIN-SUFFIX,chess-results.com
-DOMAIN-SUFFIX,ratings.ruchess.ru
-DOMAIN-SUFFIX,chess.com
-DOMAIN-SUFFIX,chesscomfiles.com
-DOMAIN-SUFFIX,lichess.org
-DOMAIN-SUFFIX,lichess1.org
-DOMAIN-SUFFIX,lichess.ovh
-DOMAIN-SUFFIX,lichess.dev
-
-# 4PDA / Хабр
-DOMAIN-SUFFIX,4pda.to
-DOMAIN-SUFFIX,habr.com
+# Custom_proxy.list — личные исключения и сервисы (PROXY)
 
 # Нейросети
 DOMAIN-SUFFIX,grok.com
@@ -18,36 +6,46 @@ DOMAIN-SUFFIX,x.ai
 DOMAIN-SUFFIX,claude.ai
 DOMAIN-SUFFIX,anthropic.com
 
-# Qwen
+# Qwen и Alibaba Cloud
 DOMAIN-SUFFIX,qwen.ai
-DOMAIN-SUFFIX,dashscope.aliyuncs.com
+DOMAIN-SUFFIX,cdn.qwenlm.ai
 DOMAIN-SUFFIX,tongyi.aliyun.com
-DOMAIN-SUFFIX,bailian.aliyuncs.com
-DOMAIN-SUFFIX,bailian-ai.aliyuncs.com
 DOMAIN-SUFFIX,aliyuncs.com
 DOMAIN-SUFFIX,alicdn.com
-DOMAIN-SUFFIX,cdn.qwenlm.ai
 
-# Диагностика сети / IP
+# Шахматы
+DOMAIN-SUFFIX,chess.com
+DOMAIN-SUFFIX,chesscomfiles.com
+DOMAIN-SUFFIX,chess-results.com
+DOMAIN-SUFFIX,ratings.ruchess.ru
+DOMAIN-SUFFIX,lichess.org
+DOMAIN-SUFFIX,lichess1.org
+DOMAIN-SUFFIX,lichess.ovh
+DOMAIN-SUFFIX,lichess.dev
+
+# Форумы и IT-ресурсы
+DOMAIN-SUFFIX,4pda.to
+DOMAIN-SUFFIX,habr.com
+
+# Диагностика сети и проверка IP
 DOMAIN-SUFFIX,ipinfo.io
 DOMAIN-SUFFIX,ipify.org
-DOMAIN,api.ipify.org
 DOMAIN-SUFFIX,ifconfig.me
 DOMAIN-SUFFIX,icanhazip.com
 DOMAIN-SUFFIX,ip-api.com
 DOMAIN-SUFFIX,ipleak.net
 DOMAIN-SUFFIX,browserleaks.com
-DOMAIN,cp.cloudflare.com
-DOMAIN,speed.cloudflare.com
 DOMAIN-SUFFIX,ipchicken.com
 DOMAIN-SUFFIX,whatismyip.com
+DOMAIN,cp.cloudflare.com
+DOMAIN,speed.cloudflare.com
 
-# Трекеры
+# Торрент-трекеры
 DOMAIN-KEYWORD,rutor
 DOMAIN-KEYWORD,rutracker
 DOMAIN-KEYWORD,kinozal
 
-# Разные
+# Разное
 DOMAIN-SUFFIX,crowdin.com
 DOMAIN-SUFFIX,mp3tag.app
 DOMAIN-SUFFIX,forumimage.ru

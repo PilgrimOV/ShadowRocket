@@ -1,7 +1,6 @@
-# Custom_whitelist.list — расширенный DIRECT для критичных сервисов РФ (улица / общие правила)
-# Updated: 2026-12-10
+# Custom_whitelist.list — критичные сервисы РФ (DIRECT)
 
-# === Тюменская область (региональный белый список) ===
+# Региональные сервисы (Тюмень)
 DOMAIN-SUFFIX,tgt72.ru
 DOMAIN-SUFFIX,tmn-parking.ru
 DOMAIN-SUFFIX,admtyumen.ru
@@ -9,7 +8,7 @@ DOMAIN-SUFFIX,72to.ru
 DOMAIN-SUFFIX,tyumen-city.ru
 DOMAIN-SUFFIX,iris72.ru
 
-# === Экосистема Яндекса (служебные, карты, облако, сервисы) ===
+# Яндекс
 DOMAIN-SUFFIX,yandex.ru
 DOMAIN-SUFFIX,yandex.net
 DOMAIN-SUFFIX,yandex.com
@@ -25,7 +24,7 @@ DOMAIN-SUFFIX,kinopoisk.ru
 DOMAIN-SUFFIX,auto.ru
 DOMAIN-SUFFIX,edadeal.ru
 
-# === ВК / MAX / Mail.ru / RuStore ===
+# ВК, MAX и Mail.ru
 DOMAIN-SUFFIX,vk.ru
 DOMAIN-SUFFIX,vk.com
 DOMAIN-SUFFIX,vk.me
@@ -47,7 +46,7 @@ DOMAIN-SUFFIX,dzen.ru
 DOMAIN-SUFFIX,apptracer.ru
 DOMAIN-SUFFIX,studilka.ru
 
-# === Маркетплейсы и классифайды ===
+# Маркетплейсы и объявления
 DOMAIN-SUFFIX,ozon.ru
 DOMAIN-SUFFIX,ozone.ru
 DOMAIN-SUFFIX,ozonusercontent.com
@@ -74,7 +73,7 @@ DOMAIN-SUFFIX,cian.ru
 DOMAIN-SUFFIX,drom.ru
 DOMAIN-SUFFIX,hh.ru
 
-# === Продукты, супермаркеты и доставка еды ===
+# Продукты и доставка еды
 DOMAIN-SUFFIX,x5.ru
 DOMAIN-SUFFIX,x5static.net
 DOMAIN-SUFFIX,x5media.ru
@@ -101,7 +100,7 @@ DOMAIN-SUFFIX,dodois.io
 DOMAIN-SUFFIX,vkusnoitochka.ru
 DOMAIN-SUFFIX,burgerkingrus.ru
 
-# === Крупный ритейл (спорт, электроника, дом, одежда, дети — режут иностранный IP) ===
+# Магазины и ритейл
 DOMAIN-SUFFIX,sportmaster.ru
 DOMAIN-SUFFIX,dns-shop.ru
 DOMAIN-SUFFIX,mvideo.ru
@@ -123,7 +122,11 @@ DOMAIN-SUFFIX,litres.ru
 DOMAIN-SUFFIX,kari.com
 DOMAIN-SUFFIX,ostin.com
 
-# === Транспорт, такси, авиа, ЖД ===
+# Транспорт, карты и путешествия
+DOMAIN-SUFFIX,2gis.ru
+DOMAIN-SUFFIX,2gis.com
+DOMAIN-SUFFIX,mosmetro.ru
+DOMAIN-SUFFIX,mosmetro.tech
 DOMAIN-SUFFIX,rzd.ru
 DOMAIN-SUFFIX,grandtrain.ru
 DOMAIN-SUFFIX,aeroexpress.ru
@@ -133,17 +136,18 @@ DOMAIN-SUFFIX,pobeda.aero
 DOMAIN-SUFFIX,utair.ru
 DOMAIN-SUFFIX,uralairlines.ru
 DOMAIN-SUFFIX,tutu.ru
+DOMAIN-SUFFIX,tu-tu.ru
 DOMAIN-SUFFIX,aviasales.ru
+DOMAIN-SUFFIX,ostrovok.ru
+DOMAIN-SUFFIX,sputnik8.com
 DOMAIN-SUFFIX,taximaxim.ru
 DOMAIN-SUFFIX,taximaxim.com
 DOMAIN-SUFFIX,taxsee.ru
 DOMAIN-SUFFIX,taxsee.com
 DOMAIN-SUFFIX,citydrive.ru
 DOMAIN-SUFFIX,starline.ru
-DOMAIN-SUFFIX,2gis.ru
-DOMAIN-SUFFIX,2gis.com
 
-# === Доставка и логистика ===
+# Доставка и логистика
 DOMAIN-SUFFIX,cdek.ru
 DOMAIN-SUFFIX,cdek.shopping
 DOMAIN-SUFFIX,cdek.tech
@@ -156,7 +160,7 @@ DOMAIN-SUFFIX,fivepost.ru
 DOMAIN-SUFFIX,5post.ru
 DOMAIN-SUFFIX,dostavista.ru
 
-# === Аптеки и медицина ===
+# Аптеки и медицина
 DOMAIN-SUFFIX,apteka.ru
 DOMAIN-SUFFIX,eapteka.ru
 DOMAIN-SUFFIX,zdravcity.ru
@@ -168,7 +172,7 @@ DOMAIN-SUFFIX,gemotest.ru
 DOMAIN-SUFFIX,cmd-online.ru
 DOMAIN-SUFFIX,prodoctorov.ru
 
-# === Операторы связи и провайдеры ===
+# Операторы связи и провайдеры
 DOMAIN-SUFFIX,mts.ru
 DOMAIN-SUFFIX,mwsapis.ru
 DOMAIN-SUFFIX,mts-ws.net
@@ -184,13 +188,15 @@ DOMAIN-SUFFIX,motivtelecom.ru
 DOMAIN-SUFFIX,sbermobile.ru
 DOMAIN-SUFFIX,tmobile.ru
 
-# === Онлайн-кинотеатры и сервисы РФ из белого списка ===
+# Кинотеатры и медиа
 DOMAIN-SUFFIX,rutube.ru
 DOMAIN-SUFFIX,okko.tv
 DOMAIN-SUFFIX,ivi.ru
 DOMAIN-SUFFIX,premier.one
 DOMAIN-SUFFIX,wink.ru
 DOMAIN-SUFFIX,kion.ru
+
+# Деловые и справочные сервисы
 DOMAIN-SUFFIX,gismeteo.ru
 DOMAIN-SUFFIX,kontur.ru
 DOMAIN-SUFFIX,sbis.ru
@@ -199,8 +205,13 @@ DOMAIN-SUFFIX,evotor.ru
 DOMAIN-SUFFIX,chestnyznak.ru
 DOMAIN-SUFFIX,crpt.ru
 
-# === Общая инфраструктура приложений РФ и время ===
+# Инфраструктура, CDN и время
+DOMAIN-SUFFIX,selcdn.net
+DOMAIN-SUFFIX,selcdn.ru
 DOMAIN-SUFFIX,inappstory.ru
 DOMAIN-SUFFIX,mindbox.ru
 DOMAIN-SUFFIX,carrotquest.io
+DOMAIN-SUFFIX,kinescope.io
+DOMAIN-SUFFIX,kinescopecdn.net
+DOMAIN-SUFFIX,strmerce.live
 DOMAIN-SUFFIX,pool.ntp.org

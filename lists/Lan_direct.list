@@ -1,11 +1,6 @@
-# NAME: Lan_direct
-# AUTHOR: PilgrimOV
-# REPO: https://github.com/PilgrimOV/ShadowRocket
-# UPDATED: 2026-12-10
-# TOTAL: 150
-# DESCRIPTION: Private LAN, Bonjour/mDNS, Tailscale, router admin domains and IP ranges for DIRECT policy.
+# Lan_direct.list — локальная сеть, роутеры и обратный DNS (DIRECT)
 
-# --- IPv4 Private and Reserved Ranges ---
+# Подсети IPv4
 IP-CIDR,0.0.0.0/8,no-resolve
 IP-CIDR,10.0.0.0/8,no-resolve
 IP-CIDR,100.64.0.0/10,no-resolve
@@ -20,14 +15,14 @@ IP-CIDR,198.51.100.0/24,no-resolve
 IP-CIDR,203.0.113.0/24,no-resolve
 IP-CIDR,224.0.0.0/3,no-resolve
 
-# --- IPv6 Private, Reserved and Link-Local Ranges ---
+# Подсети IPv6
 IP-CIDR6,::/127,no-resolve
 IP-CIDR6,::1/128,no-resolve
 IP-CIDR6,fc00::/7,no-resolve
 IP-CIDR6,fe80::/10,no-resolve
 IP-CIDR6,ff00::/8,no-resolve
 
-# --- Local Domains, Apple Bonjour and Tailscale ---
+# Локальные домены, Bonjour и Tailscale
 DOMAIN,localhost
 DOMAIN-SUFFIX,home.arpa
 DOMAIN-SUFFIX,internal
@@ -36,7 +31,7 @@ DOMAIN-SUFFIX,local
 DOMAIN-SUFFIX,localdomain
 DOMAIN-SUFFIX,ts.net
 
-# --- Router Management Domains ---
+# Домены роутеров и сетевых устройств
 DOMAIN,asusrouter.com
 DOMAIN,instant.arubanetworks.com
 DOMAIN,local.adguard.org
@@ -68,7 +63,7 @@ DOMAIN-SUFFIX,tplogin.cn
 DOMAIN-SUFFIX,wifi.cmcc
 DOMAIN-SUFFIX,zte.home
 
-# --- Reverse DNS PTR Records (IPv4 in-addr.arpa) ---
+# Обратный DNS (IPv4)
 DOMAIN-SUFFIX,10.in-addr.arpa
 DOMAIN-SUFFIX,64.100.in-addr.arpa
 DOMAIN-SUFFIX,65.100.in-addr.arpa
@@ -158,7 +153,7 @@ DOMAIN-SUFFIX,100.51.198.in-addr.arpa
 DOMAIN-SUFFIX,113.0.203.in-addr.arpa
 DOMAIN-SUFFIX,255.255.255.255.in-addr.arpa
 
-# --- Reverse DNS PTR Records (IPv6 ip6.arpa) ---
+# Обратный DNS (IPv6)
 DOMAIN-SUFFIX,1.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.ip6.arpa
 DOMAIN-SUFFIX,8.b.d.0.1.0.0.2.ip6.arpa
 DOMAIN-SUFFIX,8.e.f.ip6.arpa
