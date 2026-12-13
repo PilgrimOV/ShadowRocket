@@ -215,3 +215,27 @@ DOMAIN-SUFFIX,kinescope.io
 DOMAIN-SUFFIX,kinescopecdn.net
 DOMAIN-SUFFIX,strmerce.live
 DOMAIN-SUFFIX,pool.ntp.org
+
+# Яндекс (недостающие домены)
+DOMAIN-SUFFIX,ya.ru
+DOMAIN-SUFFIX,yandex-net.ru
+DOMAIN-SUFFIX,yandex-bank.net
+DOMAIN-SUFFIX,yastat.net
+DOMAIN-SUFFIX,webvisor.com
+DOMAIN-SUFFIX,webvisor.org
+
+# 2ГИС / Wildberries / VK
+DOMAIN-SUFFIX,2giskz.app
+DOMAIN-SUFFIX,wbstatic.net
+DOMAIN-SUFFIX,vk-analytics.ru
+DOMAIN-SUFFIX,vkvideo.ru
+
+# Alipay и китайская платёжная обвязка (единым маршрутом в DIRECT вместе с AliExpress)
+DOMAIN-SUFFIX,alipay.com
+DOMAIN-SUFFIX,alipay.com.cn
+DOMAIN-SUFFIX,alipayobjects.com
+DOMAIN-SUFFIX,alipays.com
+DOMAIN-SUFFIX,alibabachengdun.com
+DOMAIN-SUFFIX,95516.com
+DOMAIN-SUFFIX,cainiao.com
+DOMAIN-SUFFIX,mmstat.com

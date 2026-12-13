@@ -379,3 +379,16 @@ DOMAIN-SUFFIX,gismeteo.st
 DOMAIN-SUFFIX,meteofor.com
 DOMAIN-SUFFIX,meteofor.st
 DOMAIN-SUFFIX,snegurochkacup.ru
+
+# 2ГИС
+DOMAIN-SUFFIX,2giskz.app
+
+# Alipay и китайская платёжная обвязка (DIRECT)
+DOMAIN-SUFFIX,alipay.com
+DOMAIN-SUFFIX,alipay.com.cn
+DOMAIN-SUFFIX,alipayobjects.com
+DOMAIN-SUFFIX,alipays.com
+DOMAIN-SUFFIX,alibabachengdun.com
+DOMAIN-SUFFIX,95516.com
+DOMAIN-SUFFIX,cainiao.com
+DOMAIN-SUFFIX,mmstat.com
