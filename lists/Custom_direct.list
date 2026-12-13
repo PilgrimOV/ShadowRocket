@@ -155,6 +155,7 @@ DOMAIN-SUFFIX,2gis.cz
 DOMAIN-SUFFIX,2gis.ge
 DOMAIN-SUFFIX,2gis.kg
 DOMAIN-SUFFIX,2gis.kz
+DOMAIN-SUFFIX,2giskz.app
 DOMAIN-SUFFIX,2gis.tech
 DOMAIN-SUFFIX,2gis.tj
 DOMAIN-SUFFIX,2gis.ua
@@ -213,17 +214,32 @@ DOMAIN-SUFFIX,wbwh.tech
 DOMAIN-SUFFIX,paywb.com
 DOMAIN-SUFFIX,wibes.com
 DOMAIN-SUFFIX,avito.st
-DOMAIN-SUFFIX,aliexpress.com
-DOMAIN-SUFFIX,aliexpress-media.com
-DOMAIN-SUFFIX,aestatic.net
-DOMAIN-SUFFIX,aliapp.org
-DOMAIN-SUFFIX,taobao.com
-DOMAIN-SUFFIX,alibaba.com
 DOMAIN-SUFFIX,static1-sima-land.com
 DOMAIN-SUFFIX,cdek.shopping
 DOMAIN-SUFFIX,cdek.tech
 DOMAIN-SUFFIX,5post.market
 DOMAIN-SUFFIX,xn--90ab.com
+
+# AliExpress, Alipay, Alibaba и Qwen
+DOMAIN-SUFFIX,aliexpress.com
+DOMAIN-SUFFIX,aliexpress-media.com
+DOMAIN-SUFFIX,aestatic.net
+DOMAIN-SUFFIX,aliapp.org
+DOMAIN-SUFFIX,alicdn.com
+DOMAIN-SUFFIX,taobao.com
+DOMAIN-SUFFIX,alibaba.com
+DOMAIN-SUFFIX,cainiao.com
+DOMAIN-SUFFIX,mmstat.com
+DOMAIN-SUFFIX,alipay.com
+DOMAIN-SUFFIX,alipay.com.cn
+DOMAIN-SUFFIX,alipayobjects.com
+DOMAIN-SUFFIX,alipays.com
+DOMAIN-SUFFIX,alibabachengdun.com
+DOMAIN-SUFFIX,95516.com
+DOMAIN-SUFFIX,aliyuncs.com
+DOMAIN-SUFFIX,aliyun.com
+DOMAIN-SUFFIX,qwen.ai
+DOMAIN-SUFFIX,qwenlm.ai
 
 # Магазины, еда и ритейл
 DOMAIN-SUFFIX,x5.ai
@@ -346,13 +362,6 @@ DOMAIN-SUFFIX,kaspersky.com
 DOMAIN-SUFFIX,myoffice.team
 DOMAIN-SUFFIX,tarantool.io
 
-# AliExpress / Qwen / Alibaba Cloud
-DOMAIN-SUFFIX,alicdn.com
-DOMAIN-SUFFIX,aliyuncs.com
-DOMAIN-SUFFIX,aliyun.com
-DOMAIN-SUFFIX,qwen.ai
-DOMAIN-SUFFIX,qwenlm.ai
-
 # Разное
 DOMAIN-SUFFIX,models.dev
 DOMAIN-SUFFIX,opencode.ai
@@ -379,16 +388,3 @@ DOMAIN-SUFFIX,gismeteo.st
 DOMAIN-SUFFIX,meteofor.com
 DOMAIN-SUFFIX,meteofor.st
 DOMAIN-SUFFIX,snegurochkacup.ru
-
-# 2ГИС
-DOMAIN-SUFFIX,2giskz.app
-
-# Alipay и китайская платёжная обвязка (DIRECT)
-DOMAIN-SUFFIX,alipay.com
-DOMAIN-SUFFIX,alipay.com.cn
-DOMAIN-SUFFIX,alipayobjects.com
-DOMAIN-SUFFIX,alipays.com
-DOMAIN-SUFFIX,alibabachengdun.com
-DOMAIN-SUFFIX,95516.com
-DOMAIN-SUFFIX,cainiao.com
-DOMAIN-SUFFIX,mmstat.com

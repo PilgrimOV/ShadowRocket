@@ -9,16 +9,22 @@ DOMAIN-SUFFIX,tyumen-city.ru
 DOMAIN-SUFFIX,iris72.ru
 
 # Яндекс
+DOMAIN-SUFFIX,ya.ru
 DOMAIN-SUFFIX,yandex.ru
 DOMAIN-SUFFIX,yandex.net
+DOMAIN-SUFFIX,yandex-net.ru
 DOMAIN-SUFFIX,yandex.com
 DOMAIN-SUFFIX,yandex.com.tr
 DOMAIN-SUFFIX,yandex
+DOMAIN-SUFFIX,yandex-bank.net
+DOMAIN-SUFFIX,yastat.net
 DOMAIN-SUFFIX,yastatic.net
 DOMAIN-SUFFIX,yandexcloud.net
 DOMAIN-SUFFIX,yandexadexchange.net
 DOMAIN-SUFFIX,yango.com
 DOMAIN-SUFFIX,yantp.net
+DOMAIN-SUFFIX,webvisor.com
+DOMAIN-SUFFIX,webvisor.org
 DOMAIN-SUFFIX,network-lc.ru
 DOMAIN-SUFFIX,kinopoisk.ru
 DOMAIN-SUFFIX,auto.ru
@@ -35,6 +41,8 @@ DOMAIN-SUFFIX,vkuservideo.net
 DOMAIN-SUFFIX,vkuseraudio.net
 DOMAIN-SUFFIX,vk-cdn.net
 DOMAIN-SUFFIX,vk-portal.net
+DOMAIN-SUFFIX,vk-analytics.ru
+DOMAIN-SUFFIX,vkvideo.ru
 DOMAIN-SUFFIX,ok.ru
 DOMAIN-SUFFIX,okcdn.ru
 DOMAIN-SUFFIX,mycdn.me
@@ -54,10 +62,19 @@ DOMAIN-SUFFIX,wildberries.ru
 DOMAIN-SUFFIX,wb.ru
 DOMAIN-SUFFIX,wbbasket.ru
 DOMAIN-SUFFIX,geobasket.ru
+DOMAIN-SUFFIX,wbstatic.net
 DOMAIN-SUFFIX,megamarket.ru
 DOMAIN-SUFFIX,sbermegamarket.ru
 DOMAIN-SUFFIX,avito.ru
 DOMAIN-SUFFIX,avito.st
+DOMAIN-SUFFIX,sima-land.ru
+DOMAIN-SUFFIX,static1-sima-land.com
+DOMAIN-SUFFIX,domclick.ru
+DOMAIN-SUFFIX,cian.ru
+DOMAIN-SUFFIX,drom.ru
+DOMAIN-SUFFIX,hh.ru
+
+# AliExpress, Alipay и китайская обвязка
 DOMAIN-SUFFIX,aliexpress.ru
 DOMAIN-SUFFIX,aliexpress.com
 DOMAIN-SUFFIX,aliexpress-media.com
@@ -66,12 +83,14 @@ DOMAIN-SUFFIX,aliapp.org
 DOMAIN-SUFFIX,alicdn.com
 DOMAIN-SUFFIX,taobao.com
 DOMAIN-SUFFIX,alibaba.com
-DOMAIN-SUFFIX,sima-land.ru
-DOMAIN-SUFFIX,static1-sima-land.com
-DOMAIN-SUFFIX,domclick.ru
-DOMAIN-SUFFIX,cian.ru
-DOMAIN-SUFFIX,drom.ru
-DOMAIN-SUFFIX,hh.ru
+DOMAIN-SUFFIX,cainiao.com
+DOMAIN-SUFFIX,mmstat.com
+DOMAIN-SUFFIX,alipay.com
+DOMAIN-SUFFIX,alipay.com.cn
+DOMAIN-SUFFIX,alipayobjects.com
+DOMAIN-SUFFIX,alipays.com
+DOMAIN-SUFFIX,alibabachengdun.com
+DOMAIN-SUFFIX,95516.com
 
 # Продукты и доставка еды
 DOMAIN-SUFFIX,x5.ru
@@ -125,6 +144,7 @@ DOMAIN-SUFFIX,ostin.com
 # Транспорт, карты и путешествия
 DOMAIN-SUFFIX,2gis.ru
 DOMAIN-SUFFIX,2gis.com
+DOMAIN-SUFFIX,2giskz.app
 DOMAIN-SUFFIX,mosmetro.ru
 DOMAIN-SUFFIX,mosmetro.tech
 DOMAIN-SUFFIX,rzd.ru
@@ -215,27 +235,3 @@ DOMAIN-SUFFIX,kinescope.io
 DOMAIN-SUFFIX,kinescopecdn.net
 DOMAIN-SUFFIX,strmerce.live
 DOMAIN-SUFFIX,pool.ntp.org
-
-# Яндекс (недостающие домены)
-DOMAIN-SUFFIX,ya.ru
-DOMAIN-SUFFIX,yandex-net.ru
-DOMAIN-SUFFIX,yandex-bank.net
-DOMAIN-SUFFIX,yastat.net
-DOMAIN-SUFFIX,webvisor.com
-DOMAIN-SUFFIX,webvisor.org
-
-# 2ГИС / Wildberries / VK
-DOMAIN-SUFFIX,2giskz.app
-DOMAIN-SUFFIX,wbstatic.net
-DOMAIN-SUFFIX,vk-analytics.ru
-DOMAIN-SUFFIX,vkvideo.ru
-
-# Alipay и китайская платёжная обвязка (единым маршрутом в DIRECT вместе с AliExpress)
-DOMAIN-SUFFIX,alipay.com
-DOMAIN-SUFFIX,alipay.com.cn
-DOMAIN-SUFFIX,alipayobjects.com
-DOMAIN-SUFFIX,alipays.com
-DOMAIN-SUFFIX,alibabachengdun.com
-DOMAIN-SUFFIX,95516.com
-DOMAIN-SUFFIX,cainiao.com
-DOMAIN-SUFFIX,mmstat.com
