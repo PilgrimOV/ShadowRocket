@@ -11,9 +11,10 @@ needs access, use links or documented paths back to this repository.
 Active layout:
 
 - `configs/AppleTV.conf`
-- `configs/Doma_Wi-Fi.conf`
-- `configs/Manual.conf`
-- `configs/Ne_doma_Whitelist.conf`
+- `configs/Doma.conf`
+- `configs/Doma_Auto.conf`
+- `configs/Ne_doma.conf`
+- `configs/Ne_doma_Auto.conf`
 - `configs/Work.conf`
 - `lists/Banking_direct.list`
 - `lists/Custom_direct.list`
