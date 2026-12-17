@@ -10,14 +10,18 @@ needs access, use links or documented paths back to this repository.
 
 Active layout:
 
+- `configs/AppleTV.conf`
 - `configs/Doma_Wi-Fi.conf`
+- `configs/Manual.conf`
 - `configs/Ne_doma_Whitelist.conf`
 - `configs/Work.conf`
 - `lists/Banking_direct.list`
 - `lists/Custom_direct.list`
 - `lists/Custom_proxy.list`
-- `lists/Gemini_domains.list`
-- `lists/Gemini_ip.list`
+- `lists/Custom_whitelist.list`
+- `lists/Gemini.list`
+- `lists/Lan_direct.list`
+- `lists/OpenAI.list`
 - `scripts/subscriptions/` stores credential-free subscription display
   scripts and their deterministic checks. For naming, filtering, installation,
   or runtime changes, read its `README.md`; edit `naming.js` and regenerate
