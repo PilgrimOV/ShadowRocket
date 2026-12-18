@@ -80,8 +80,8 @@ endpoints in tracked files.
 
 ### Issue tracker
 
-Project specs, implementation tickets, and Wayfinder maps live under `.scratch/`; see [local tracker rules](docs/agents/issue-tracker.md).
+Project specs, implementation tickets, and Wayfinder maps live under `.scratch/`; see [local tracker rules](../Skills/docs/agents/issue-tracker.md).
 
 ### Domain docs
 
-This is a single-context project; see [domain documentation rules](docs/agents/domain.md).
+This is a single-context project; see [domain documentation rules](../Skills/docs/agents/domain.md).
