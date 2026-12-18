@@ -8,9 +8,8 @@ This repository stores live user-managed Shadowrocket configs and rule lists.
 Do not create parallel editable copies in other repositories. If another repo
 needs access, use links or documented paths back to this repository.
 
-Active layout:
+Active layout (5 profiles and 7 rule lists):
 
-- `configs/AppleTV.conf`
 - `configs/Doma.conf`
 - `configs/Doma_Auto.conf`
 - `configs/Ne_doma.conf`
@@ -23,15 +22,12 @@ Active layout:
 - `lists/Gemini.list`
 - `lists/Lan_direct.list`
 - `lists/OpenAI.list`
-- `scripts/subscriptions/` stores credential-free subscription display
-  scripts and their deterministic checks. For naming, filtering, installation,
-  or runtime changes, read its `README.md`; edit `naming.js` and regenerate
-  the five standalone filters with `build.cjs`.
 
 Archive layout:
 
 - `configs_old/` contains historical profiles and is not part of the active
   edit surface unless the user explicitly asks to change it.
+- Legacy client-side subscription JS filters are retired to the local Git archive (`git show refs/archive/retired:ARCHIVE.md`, see [local archive rules](../Skills/docs/agents/git-publication.md#local-archives)), superseded by [shadowrocket-sub-sync](../MacBookHelper/docs/areas/network-vpn/shadowrocket-sub-sync.md) and `vps-sub-publisher` in [VPS](../VPS/scripts/README.md).
 
 ## Hard Edit Rules
 
